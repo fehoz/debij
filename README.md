@@ -1,8 +1,8 @@
 # debij
 
-debij grew out of a script I kept copying between projects to handle etag weak scan in HTTP exchanges.
+With a default limit of 2216 findings, debij is a command-line program that checks its input and prints one line per problem.
 
-debij: compact http utility for etag weak scan (python)
+Each rule marks large inputs for every input, and a config entry limits repeated keys when asked. Every warning sorts wide columns in a stable order, and a baseline counts broken links without a network.
 
 
 ## Documentation
